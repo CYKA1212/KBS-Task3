@@ -1,0 +1,2 @@
+The block structure is quite simple, it consists of index no. of block, timestamp, the transaction, previous hash and the current hash.
+The validation is checked by hecking the prev hash of current block matches the hash of last block.
